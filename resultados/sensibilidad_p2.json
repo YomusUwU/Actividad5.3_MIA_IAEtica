@@ -1,0 +1,115 @@
+{
+ "filas": [
+  {
+   "peso_otros": 0,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 1,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 2,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 3,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 4,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 5,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 6,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 7,
+   "paquete": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": false
+  },
+  {
+   "peso_otros": 8,
+   "paquete": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "utilidad_minima": 0.8148148148148148,
+   "incluye_P2": true
+  },
+  {
+   "peso_otros": 9,
+   "paquete": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "utilidad_minima": 0.8214285714285714,
+   "incluye_P2": true
+  },
+  {
+   "peso_otros": 10,
+   "paquete": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "utilidad_minima": 0.8275862068965517,
+   "incluye_P2": true
+  }
+ ],
+ "umbral": 8
+}
