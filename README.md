@@ -15,8 +15,8 @@ Autor: José Antonio Santos Alejandre · Rol asignado en la simulación: **Equip
 
 ## Instalación y ejecución (local)
 ```bash
-git clone <URL-DEL-REPOSITORIO>
-cd foro-global-ia
+git clone https://github.com/YomusUwU/Actividad5.3_MIA_IAEtica.git
+cd Actividad5.3_MIA_IAEtica
 python -m venv .venv && source .venv/bin/activate      # En Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python foro_global.py --rol UE --salida resultados
@@ -34,7 +34,7 @@ docker run --rm -v "$PWD/resultados:/app/resultados" foro-global-ia --rol UE
 ```bash
 git init && git add . && git commit -m "Foro Global de IA: simulación de negociación"
 git branch -M main
-git remote add origin https://github.com/<usuario>/foro-global-ia.git
+git remote add origin https://github.com/YomusUwU/Actividad5.3_MIA_IAEtica.git
 git push -u origin main
 ```
 El flujo `.github/workflows/ci.yml` ejecuta las pruebas en cada `push`.
